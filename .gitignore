@@ -1,6 +1,7 @@
 __pycache__/
 *.py[cod]
 *.so
+*.exe
 .venv/
 *.egg-info/
 dist/
@@ -20,3 +21,13 @@ examples/*.csv
 
 # macOS
 .DS_Store
+
+# User preset and profiling outputs
+trdrop_preset.yaml
+trdrop_profile.csv
+trdrop_profile.summary.txt
+
+# Transient icon conversion workspace
+*.iconset/
+
+!uv.lock
